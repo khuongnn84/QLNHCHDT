@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Phân Tích Đề Thi",
+  "description": "Hệ thống trực quan hóa và phân tích chất lượng đề thi, câu hỏi, chuẩn đầu ra (CDR), đáp án nhiễu và độ lệch phân phối điểm từ dữ liệu Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
